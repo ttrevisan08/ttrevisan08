@@ -13,10 +13,12 @@ Builder and aspiring engineer based in Porto Alegre, Brazil. I focus on **applie
 - **[Step Up](https://github.com/ttrevisan08/step-up)** — free peer-tutored English bootcamps reaching 220+ students across Brazil, Peru, and Spain with 33 mentors.
 
 ### What I'm working on
-- **Financial AI for SMBs** — CEO of a stealth startup in the **Canastra Ventures AI Residency (Cohort R1'26, 0.55% acceptance)**, building AI workflows and agents that turn fragmented business data into clear financial decisions.
+- **Financial AI for SMBs** — CEO & Founder at **[Hibeex](https://www.hibeex.com.br)** (part of **Canastra Ventures AI Residency, Cohort R1'26, 0.55% acceptance**), building AI workflows and agents that turn fragmented business data into clear financial decisions.
 
 ### Stack & Tools
 `Python` · `TypeScript` · `Next.js` · `Supabase` · `Pandas` · `Machine Learning` · `AI Agents & LLMs` · `SQL` · `HTML/CSS`
 
 ### Connect
+- [Website](https://teodorotrevisan.com)
+- [Hibeex](https://www.hibeex.com.br)
 - [LinkedIn](https://www.linkedin.com/in/teodoro-trevisan)
